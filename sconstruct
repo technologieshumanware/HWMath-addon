@@ -194,7 +194,7 @@ def installWebDriverLib():
 	res = env.Execute(
 		f'powershell -File installLib.ps1 '
 		f'-Library WebDriverLib '
-		f'-Version 2.0.0.47 '
+		f'-Version 3.0.0.58 '
 		f'-NugetPath "{nuget}"'
 	)
 

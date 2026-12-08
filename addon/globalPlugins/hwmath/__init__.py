@@ -104,6 +104,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
         instanceGP = self
         self.isEnabled = False
         self._saveSettingToRegistry()
+        config.post_configProfileSwitch.register(self.handleConfigProfileSwitch)
         NVDASettingsDialog.categoryClasses.append(AddonSettingsPanel)
 
     def _saveSettingToRegistry(self):
@@ -126,12 +127,18 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
     def script_settings(self, gesture):
         wx.CallAfter(self.onSettings, None)
 
-    def handleConfigProfileSwitch(self):
+    def handleConfigProfileSwitch(self, *args, **kwargs):
+        # The active profile may carry a different math braille code.
+        # config.conf["HWMath"]["mathCodeChoice"] is profile-aware, but the actual
+        # MathML->braille translation (WebDriverLib) reads the code from the registry,
+        # so the registry must be re-synced on every profile switch.
+        self._saveSettingToRegistry()
         if self.isEnabled:
             self.disable()
             self.enable()
 
     def terminate(self):
+        config.post_configProfileSwitch.unregister(self.handleConfigProfileSwitch)
         reader.terminate()
         self.disable()
         NVDASettingsDialog.categoryClasses.remove(AddonSettingsPanel)

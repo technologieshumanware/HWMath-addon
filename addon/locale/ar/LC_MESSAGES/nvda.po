@@ -1,6 +1,6 @@
 # UNTRANSLATED STRINGS FOR NVDA ADDON
 # Language: ar
-# Generated: 2026-03-24 11:46:01
+# Generated: 2026-11-09 11:03:21
 #
 # Please translate the msgstr lines and use import-translations.py
 # to merge them back into the main .po file.
@@ -8,8 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-22 14:40-0400\n"
+"POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -17,11 +16,17 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.5\n"
+
+#. Translators: dialog title when announcing an error
+#: addon\globalPlugins\hwmath\KSMathProvider.py:18
+msgid "HWMath Error"
+msgstr "خطأ في HWMath"
 
 #. Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 #: ..\hwmath\buildVars.py:26
-msgid "Allow display and announcement of MathML content, and interaction with MathML"
+msgid ""
+"Allow display and announcement of MathML content, and interaction with MathML"
 msgstr "السماح بعرض محتوى MathML والإعلان عنه، والتفاعل مع MathML"
 
 #. Translators: This is the label for a combobox in the addon settings panel.
@@ -45,19 +50,13 @@ msgstr "HWMath"
 msgid "HWMath Add-on could not be loaded correctly."
 msgstr "تعذر تحميل إضافة HWMath بشكل صحيح."
 
-#. Translators: dialog title when announcing an error
-#: ..\hwmath\addon\globalPlugins\hwmath\KSMathProvider.py:18
-#, fuzzy
-msgid "HWMath Error"
-msgstr "خطأ في إضافة HWMath"
-
 #. Translators: Math code choice for Nemeth Braille
 #: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:37
 msgid "Nemeth"
 msgstr "نيميث"
 
 #. Translators: Describes a command.
-#: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:118
+#: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:119
 #, python-format
 msgid "Shows the %s settings."
 msgstr "إظهار إعدادات %s."

@@ -8,7 +8,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-24 10:16-0400\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -18,16 +19,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.9\n"
 
-#. Translators: This is a label to inform the user this addon could not be loaded correctly
-#: hwmath\addon\globalPlugins\hwmath\KSMathProvider.py:26
-msgid "HWMath Add-on could not be loaded correctly."
-msgstr "Не удалось корректно загрузить дополнение HWMath."
-
-#. Translators: dialog title when announcing an error
-#: hwmath\addon\globalPlugins\hwmath\KSMathProvider.py:18
-msgid "HWMath Error"
-msgstr "Ошибка HWMath"
-
 #. Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 #: ..\hwmath\buildVars.py:26
 msgid ""
@@ -35,6 +26,11 @@ msgid ""
 msgstr ""
 "Позволяет отображать и озвучивать содержимое MathML, а также "
 "взаимодействовать с MathML"
+
+#. Translators: This is the label for a combobox in the addon settings panel.
+#: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:67
+msgid "Braille code for MathML content:"
+msgstr "Код шрифта Брайля для содержимого MathML:"
 
 #. Translators: Math code choice for French Braille
 #: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:41
@@ -47,13 +43,23 @@ msgstr "FR"
 msgid "HWMath"
 msgstr "HWMath"
 
+#. Translators: This is a label to inform the user this addon could not be loaded correctly
+#: ..\hwmath\addon\globalPlugins\hwmath\KSMathProvider.py:26
+msgid "HWMath Add-on could not be loaded correctly."
+msgstr "Не удалось корректно загрузить дополнение HWMath."
+
+#. Translators: dialog title when announcing an error
+#: ..\hwmath\addon\globalPlugins\hwmath\KSMathProvider.py:18
+msgid "HWMath Error"
+msgstr "Ошибка HWMath"
+
 #. Translators: Math code choice for Nemeth Braille
 #: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:37
 msgid "Nemeth"
 msgstr "Nemeth"
 
 #. Translators: Describes a command.
-#: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:118
+#: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:119
 #, python-format
 msgid "Shows the %s settings."
 msgstr "Показать настройку %s."
@@ -62,8 +68,3 @@ msgstr "Показать настройку %s."
 #: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:39
 msgid "UEB"
 msgstr "UEB"
-
-#. Translators: This is the label for a combobox in the addon settings panel.
-#: ..\hwmath\addon\globalPlugins\hwmath\__init__.py:67
-msgid "Braille code for MathML content:"
-msgstr "Код шрифта Брайля для содержимого MathML:"
